@@ -1,3 +1,5 @@
+# Logging and Monitoring
+
 Logging and Monitoring solve 4 distinct problems
 
 | Type                     | PWATTS                           | Features                                   |
@@ -12,6 +14,8 @@ Logging and Monitoring solve 4 distinct problems
 | --------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
 | `logging`<br>(stdlib) | Extremely flexible<br>Universal support                                        | Verbose config<br>Easy to misuse<br>Zero opinion<br>    | "I want total control"<br>Used often in libraries and<br>long-lived services                                              |
 | `loguru`              | Great dev exp<br>No boilerplate<br>Rich context<br>Exceptions, rotation, sinks | Opinionated<br>Less common <br>User decides what to log | "I want logging right now without thinking too much"<br><br>Great for solo projects, MVPs, Internal tools, Data pipelines |
+
+
 Traditional logs (whether `logging` or `loguru`) assume a few things:
 - Write-heavy, append-only loads
 - Read-later, not read-often
